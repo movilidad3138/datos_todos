@@ -10,7 +10,7 @@
     "type": "PTZ",
     "otro2": "dato2",
     "otro3": "dato3",
-    "estado": 0
+    "estado": 1
   },
   {
     "id": "1",
@@ -3535,4 +3535,5 @@
     "otro3": "dato3",
     "estado": 0
   }
+
 ]
